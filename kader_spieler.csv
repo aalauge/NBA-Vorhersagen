@@ -2,26 +2,26 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1630173,Precious Achiuwa,Sacramento Kings,0.3594,23.5505,0.2302
 1643411,Darius Acuff Jr.,Sacramento Kings,0.3645,36.7143,0.2302
 203500,Steven Adams,Houston Rockets,0.3022,20.0435,0.2302
-1628389,Bam Adebayo,Miami Heat,0.4846,32.7345,0.2302
+1628389,Bam Adebayo,Miami Heat,0.4872,32.7739,0.2302
 1643265,Jonas Aidoo,Utah Jazz,0.2304,1.0,0.2302
 1642369,Michael Ajayi,Charlotte Hornets,0.2302,12.0,0.2302
 1643022,Jaden Akins,New York Knicks,0.2286,1.0,0.2302
 1630583,Santi Aldama,Dallas Mavericks,0.366,22.3433,0.2302
 1629638,Nickeil Alexander-Walker,Atlanta Hawks,0.4177,32.675,0.2302
 1628960,Grayson Allen,Charlotte Hornets,0.3746,28.1084,0.2302
-1628386,Jarrett Allen,Cleveland Cavaliers,0.468,27.4457,0.2302
+1628386,Jarrett Allen,Cleveland Cavaliers,0.4733,27.5426,0.2302
 1630631,Jose Alvarado,New York Knicks,0.2952,17.5051,0.2302
 1643417,Nate Ament,Milwaukee Bucks,0.2125,18.1905,0.2302
 1643515,Christian Anderson,Charlotte Hornets,0.274,16.3158,0.2302
 203937,Kyle Anderson,Toronto Raptors,0.2904,15.7077,0.2302
-203507,Giannis Antetokounmpo,Miami Heat,0.6778,30.6622,0.2302
+203507,Giannis Antetokounmpo,Miami Heat,0.6765,30.75,0.2302
 1628384,OG Anunoby,New York Knicks,0.3619,33.534,0.2302
-1643113,Zack Austin,Cleveland Cavaliers,0.2302,12.0,0.2302
-1630166,Deni Avdija,Portland Trail Blazers,0.517,32.9327,0.2302
+1643113,Zack Austin,Cleveland Cavaliers,0.2332,3.0,0.2302
+1630166,Deni Avdija,Portland Trail Blazers,0.5214,32.934,0.2302
 1643591,Tobe Awaka,Chicago Bulls,0.251,10.0,0.2302
-1629028,Deandre Ayton,Washington Wizards,0.3738,21.7982,0.2302
+1629028,Deandre Ayton,Washington Wizards,0.3728,21.5948,0.2302
 1628963,Marvin Bagley III,Denver Nuggets,0.4073,16.9,0.2302
-1642846,Ace Bailey,Utah Jazz,0.3168,28.6379,0.2302
+1642846,Ace Bailey,Utah Jazz,0.3169,28.7966,0.2302
 1630163,LaMelo Ball,Minnesota Timberwolves,0.4473,28.1636,0.2302
 1628964,Mo Bamba,Utah Jazz,0.339,19.3889,0.2302
 1631094,Paolo Banchero,Orlando Magic,0.4492,34.6447,0.2302
@@ -31,7 +31,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1630567,Scottie Barnes,Toronto Raptors,0.4853,33.9,0.2302
 1642964,Brooks Barnhizer,Oklahoma City Thunder,0.2442,7.5735,0.2302
 1629628,RJ Barrett,Toronto Raptors,0.4111,31.5059,0.2302
-1629646,Charles Bassey,Golden State Warriors,0.3916,15.7059,0.2302
+1629646,Charles Bassey,Golden State Warriors,0.3917,15.7059,0.2302
 1642419,Jamison Battle,Toronto Raptors,0.274,13.0388,0.2302
 203078,Bradley Beal,LA Clippers,0.2186,20.1667,0.2302
 1641736,Reece Beekman,Washington Wizards,0.2294,1.0,0.2302
@@ -62,14 +62,14 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1643414,Mikel Brown Jr.,Brooklyn Nets,0.2799,24.4118,0.2302
 1628973,Jalen Brunson,New York Knicks,0.4874,34.8898,0.2302
 1642868,Carter Bryant,San Antonio Spurs,0.2374,12.1652,0.2302
-1628418,Thomas Bryant,Cleveland Cavaliers,0.3689,12.9556,0.2302
+1628418,Thomas Bryant,Cleveland Cavaliers,0.3691,13.0217,0.2302
 1641723,Kobe Bufkin,Utah Jazz,0.224,6.7222,0.2302
 1643415,Brayden Burries,Milwaukee Bucks,0.3526,23.3043,0.2302
 202710,Jimmy Butler III,Golden State Warriors,0.4848,31.1842,0.2302
-1641824,Matas Buzelis,Chicago Bulls,0.3774,29.0256,0.2302
+1641824,Matas Buzelis,Chicago Bulls,0.3769,29.042,0.2302
 1631288,Jamal Cain,Orlando Magic,0.2438,13.2083,0.2302
 203484,Kentavious Caldwell-Pope,Philadelphia 76ers,0.2671,22.5361,0.2302
-1641739,Toumani Camara,Portland Trail Blazers,0.2847,32.3468,0.2302
+1641739,Toumani Camara,Portland Trail Blazers,0.2878,32.373,0.2302
 203991,Clint Capela,Houston Rockets,0.3414,12.4725,0.2302
 1642928,Dylan Cardwell,Sacramento Kings,0.2972,18.4028,0.2302
 1642382,Branden Carlson,Portland Trail Blazers,0.2895,10.375,0.2302
@@ -87,66 +87,66 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1630551,Justin Champagnie,Washington Wizards,0.3753,19.8052,0.2302
 1642353,Cam Christie,LA Clippers,0.2265,7.7123,0.2302
 1631108,Max Christie,Dallas Mavericks,0.283,25.4248,0.2302
-1631321,Sidy Cissoko,Portland Trail Blazers,0.2261,21.4359,0.2302
-1630619,Moussa Cissé,Dallas Mavericks,0.2929,10.0,0.2302
+1631321,Sidy Cissoko,Portland Trail Blazers,0.2235,21.5462,0.2302
+1630619,Moussa Cissé,Dallas Mavericks,0.293,10.0,0.2302
 1641740,Jaylen Clark,Minnesota Timberwolves,0.2526,13.2065,0.2302
 203903,Jordan Clarkson,New York Knicks,0.2893,15.6224,0.2302
-1629651,Nic Claxton,Chicago Bulls,0.3837,26.3146,0.2302
+1629651,Nic Claxton,Chicago Bulls,0.379,26.1099,0.2302
 1642383,Walter Clayton Jr.,Dallas Mavericks,0.2883,19.5321,0.2302
 1642363,Nique Clifford,Oklahoma City Thunder,0.2287,20.5043,0.2302
-1642270,Donovan Clingan,Portland Trail Blazers,0.457,27.1513,0.2302
+1642270,Donovan Clingan,Portland Trail Blazers,0.4563,27.2149,0.2302
 1641730,Noah Clowney,Brooklyn Nets,0.281,25.0741,0.2302
 1642268,Isaiah Collier,Utah Jazz,0.3558,22.1538,0.2302
 1628381,John Collins,Detroit Pistons,0.3492,26.5315,0.2302
-1628380,Zach Collins,Chicago Bulls,0.2598,13.9412,0.2302
+1628380,Zach Collins,Chicago Bulls,0.2676,13.3333,0.2302
 201144,Mike Conley,Boston Celtics,0.2775,16.2639,0.2302
-1643553,Ryan Conwell,Miami Heat,0.2498,18.8889,0.2302
+1643553,Ryan Conwell,Miami Heat,0.2596,19.3158,0.2302
 1643721,Carson Cooper,Los Angeles Lakers,0.2342,7.6667,0.2302
 1643595,Quadir Copeland,Houston Rockets,0.2302,12.0,0.2302
-1641731,Bilal Coulibaly,Washington Wizards,0.2918,25.6979,0.2302
+1641731,Bilal Coulibaly,Washington Wizards,0.2888,25.5612,0.2302
 1642907,Cedric Coward,Memphis Grizzlies,0.4012,27.1321,0.2302
-1642384,Isaiah Crawford,Houston Rockets,0.2677,5.85,0.2302
+1642384,Isaiah Crawford,Houston Rockets,0.2678,5.85,0.2302
 1643018,LJ Cryer,Golden State Warriors,0.2822,12.7292,0.2302
 1630595,Cade Cunningham,Detroit Pistons,0.5246,34.2553,0.2302
 201939,Stephen Curry,Golden State Warriors,0.5762,29.5397,0.2302
 1642359,Pacôme Dadiet,New York Knicks,0.242,7.0612,0.2302
 1630700,Dyson Daniels,Atlanta Hawks,0.3839,32.822,0.2302
-203076,Anthony Davis,Washington Wizards,0.5032,33.2679,0.2302
+203076,Anthony Davis,Washington Wizards,0.5022,33.3966,0.2302
 201942,DeMar DeRozan,Denver Nuggets,0.3937,28.1504,0.2302
 1642484,RayJ Dennis,Atlanta Hawks,0.2425,10.963,0.2302
 1628978,Donte DiVincenzo,Minnesota Timberwolves,0.3087,30.4512,0.2302
 1643738,Malik Dia,New Orleans Pelicans,0.2283,4.5,0.2302
 1631217,Moussa Diabaté,Charlotte Hornets,0.3733,27.4486,0.2302
-1643813,Alpha Diallo,Denver Nuggets,0.2032,7.7143,0.2302
+1643813,Alpha Diallo,Denver Nuggets,0.2033,7.7143,0.2302
 1642885,Mohamed Diawara,New York Knicks,0.2549,9.5376,0.2302
 1641711,Gradey Dick,LA Clippers,0.2808,14.3364,0.2302
 1631172,Ousmane Dieng,Milwaukee Bucks,0.2718,18.2289,0.2302
-1631215,Khalifa Diop,Cleveland Cavaliers,0.2302,12.0,0.2302
+1631215,Khalifa Diop,Cleveland Cavaliers,0.222,3.0,0.2302
 1643717,Josh Dix,Oklahoma City Thunder,0.1904,15.7273,0.2302
 1643621,Tre Donaldson,Miami Heat,0.2136,1.6667,0.2302
 1629029,Luka Dončić,Los Angeles Lakers,0.6633,36.0481,0.2302
 1629652,Luguentz Dort,Atlanta Hawks,0.2337,26.2883,0.2302
 1630245,Ayo Dosunmu,Minnesota Timberwolves,0.4019,29.3304,0.2302
 203083,Andre Drummond,New York Knicks,0.3363,17.4444,0.2302
-1627739,Kris Dunn,LA Clippers,0.2815,26.5242,0.2302
+1627739,Kris Dunn,LA Clippers,0.2813,26.5242,0.2302
 1642346,Ryan Dunn,Phoenix Suns,0.283,17.6607,0.2302
 201142,Kevin Durant,Houston Rockets,0.4882,35.3033,0.2302
 1631105,Jalen Duren,Detroit Pistons,0.5556,27.7568,0.2302
-1643407,AJ Dybantsa,Washington Wizards,0.3019,34.3529,0.2302
+1643407,AJ Dybantsa,Washington Wizards,0.3122,34.3889,0.2302
 1642856,Egor Dëmin,Brooklyn Nets,0.2791,24.2561,0.2302
 1631106,Tari Eason,Houston Rockets,0.3153,24.9904,0.2302
 1641744,Zach Edey,Memphis Grizzlies,0.3566,21.3778,0.2302
 1642845,VJ Edgecombe,Philadelphia 76ers,0.3496,34.6387,0.2302
 1630162,Anthony Edwards,Minnesota Timberwolves,0.5235,34.8406,0.2302
-1642348,Justin Edwards,Philadelphia 76ers,0.274,13.186,0.2302
+1642348,Justin Edwards,Philadelphia 76ers,0.2741,13.186,0.2302
 1643544,Zuby Ejiofor,Atlanta Hawks,0.2931,13.4667,0.2302
 1631165,Keon Ellis,Brooklyn Nets,0.2427,20.2143,0.2302
 203954,Joel Embiid,Philadelphia 76ers,0.5039,31.7,0.2302
-1642855,Noa Essengue,Chicago Bulls,0.2555,12.05,0.2302
+1642855,Noa Essengue,Chicago Bulls,0.2542,12.6667,0.2302
 1642912,Isaiah Evans,Minnesota Timberwolves,0.2023,3.25,0.2302
 1629605,Tacko Fall,Philadelphia 76ers,0.2412,6.375,0.2302
 1642847,Jeremiah Fears,New Orleans Pelicans,0.3536,27.75,0.2302
-1642271,Kyle Filipowski,Utah Jazz,0.3711,19.7383,0.2302
+1642271,Kyle Filipowski,Utah Jazz,0.3659,19.6147,0.2302
 1627827,Dorian Finney-Smith,Atlanta Hawks,0.1869,13.6122,0.2302
 1642843,Cooper Flagg,Dallas Mavericks,0.4943,33.7,0.2302
 1642853,Rasheer Fleming,Phoenix Suns,0.2281,11.3582,0.2302
@@ -155,13 +155,13 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1628368,De'Aaron Fox,San Antonio Spurs,0.4043,30.4107,0.2302
 1642277,Johnny Furphy,Indiana Pacers,0.2354,18.2857,0.2302
 1629655,Daniel Gafford,Dallas Mavericks,0.3859,22.1237,0.2302
-1642066,Myron Gardner,Miami Heat,0.2821,9.3699,0.2302
+1642066,Myron Gardner,Miami Heat,0.2878,9.52,0.2302
 1629636,Darius Garland,LA Clippers,0.4061,31.0115,0.2302
 1630568,Luka Garza,Boston Celtics,0.3677,14.8407,0.2302
-1641718,Keyonte George,Utah Jazz,0.454,33.4375,0.2302
-1642273,Kyshawn George,Washington Wizards,0.349,31.2333,0.2302
+1641718,Keyonte George,Utah Jazz,0.4502,33.5714,0.2302
+1642273,Kyshawn George,Washington Wizards,0.354,31.2065,0.2302
 202331,Paul George,Boston Celtics,0.4044,30.3836,0.2302
-1630581,Josh Giddey,Chicago Bulls,0.415,30.6848,0.2302
+1630581,Josh Giddey,Chicago Bulls,0.4141,30.5851,0.2302
 1628983,Shai Gilgeous-Alexander,Oklahoma City Thunder,0.6725,33.6091,0.2302
 1630264,Anthony Gill,Washington Wizards,0.2881,14.1831,0.2302
 1631221,Collin Gillespie,Phoenix Suns,0.351,27.2623,0.2302
@@ -175,7 +175,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1643512,Allen Graves,Toronto Raptors,0.2953,19.4762,0.2302
 1631260,AJ Green,Milwaukee Bucks,0.2453,24.0984,0.2302
 203110,Draymond Green,Golden State Warriors,0.2572,26.8846,0.2302
-1630224,Jalen Green,Phoenix Suns,0.3203,26.7083,0.2302
+1630224,Jalen Green,New Orleans Pelicans,0.3203,26.7083,0.2302
 1629750,Javonte Green,Detroit Pistons,0.3141,18.1371,0.2302
 1630182,Josh Green,Utah Jazz,0.2069,17.3571,0.2302
 1629656,Quentin Grimes,Los Angeles Lakers,0.3187,29.1478,0.2302
@@ -184,26 +184,26 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1630169,Tyrese Haliburton,Indiana Pacers,0.3729,29.6,0.2302
 1641790,PJ Hall,Charlotte Hornets,0.2641,10.3478,0.2302
 203501,Tim Hardaway Jr.,Miami Heat,0.3064,23.4811,0.2302
-201935,James Harden,Cleveland Cavaliers,0.4719,34.5278,0.2302
-1630702,Jaden Hardy,Los Angeles Lakers,0.2783,13.0411,0.2302
+201935,James Harden,Cleveland Cavaliers,0.4726,34.4818,0.2302
+1630702,Jaden Hardy,Los Angeles Lakers,0.2784,13.0411,0.2302
 1641989,Elijah Harkless,Detroit Pistons,0.2601,17.2045,0.2302
 1642844,Dylan Harper,San Antonio Spurs,0.4151,25.4381,0.2302
 1631199,Ron Harper Jr.,Boston Celtics,0.2437,9.4909,0.2302
-202699,Tobias Harris,San Antonio Spurs,0.3521,27.7619,0.2302
+202699,Tobias Harris,San Antonio Spurs,0.3522,27.7619,0.2302
 1628404,Josh Hart,New York Knicks,0.3214,30.62,0.2302
 1628392,Isaiah Hartenstein,Oklahoma City Thunder,0.3836,25.2527,0.2302
 1630573,Sam Hauser,Boston Celtics,0.287,23.4672,0.2302
-1641722,Jordan Hawkins,Chicago Bulls,0.254,13.64,0.2302
-1629637,Jaxson Hayes,Utah Jazz,0.3677,20.1471,0.2302
-1630703,Scoot Henderson,Portland Trail Blazers,0.2685,24.5694,0.2302
+1641722,Jordan Hawkins,Chicago Bulls,0.2434,13.8312,0.2302
+1629637,Jaxson Hayes,Utah Jazz,0.3771,20.2404,0.2302
+1630703,Scoot Henderson,Portland Trail Blazers,0.2758,24.7973,0.2302
 1641707,Taylor Hendricks,Memphis Grizzlies,0.3142,18.4947,0.2302
 1629639,Tyler Herro,Milwaukee Bucks,0.4458,31.5067,0.2302
 1626209,Mario Hezonja,Cleveland Cavaliers,0.3046,18.1905,0.2302
-1627741,Buddy Hield,Chicago Bulls,0.3381,17.5402,0.2302
-201950,Jrue Holiday,Portland Trail Blazers,0.399,28.8421,0.2302
+1627741,Buddy Hield,Chicago Bulls,0.3429,17.8202,0.2302
+201950,Jrue Holiday,Portland Trail Blazers,0.3957,28.8041,0.2302
 1641842,Ronald Holland II,Detroit Pistons,0.2894,18.6667,0.2302
 1641747,DaRon Holmes II,Denver Nuggets,0.2535,6.5676,0.2302
-1631096,Chet Holmgren,Oklahoma City Thunder,0.4625,29.0267,0.2302
+1631096,Chet Holmgren,Oklahoma City Thunder,0.4626,29.0267,0.2302
 1643624,Bryce Hopkins,Denver Nuggets,0.2239,13.4444,0.2302
 201143,Al Horford,Golden State Warriors,0.2984,19.4568,0.2302
 1641724,Jett Howard,Dallas Mavericks,0.2664,10.6901,0.2302
@@ -238,24 +238,24 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1630552,Jalen Johnson,Atlanta Hawks,0.4999,34.8426,0.2302
 1629640,Keldon Johnson,San Antonio Spurs,0.3693,23.4375,0.2302
 1642352,Keshad Johnson,Miami Heat,0.2817,7.9722,0.2302
-1642848,Tre Johnson,Washington Wizards,0.2638,22.2041,0.2302
+1642848,Tre Johnson,Washington Wizards,0.2686,22.24,0.2302
 1643516,Morez Johnson Jr.,Dallas Mavericks,0.2586,18.0,0.2302
 203999,Nikola Jokić,Denver Nuggets,0.6757,35.6667,0.2302
 1630529,Herbert Jones,New Orleans Pelicans,0.2033,27.1327,0.2302
 1642403,Isaac Jones,Detroit Pistons,0.2277,3.5789,0.2302
 1642880,Kam Jones,Milwaukee Bucks,0.2312,16.6486,0.2302
 1642461,Spencer Jones,Denver Nuggets,0.209,21.0116,0.2302
-1630200,Tre Jones,Chicago Bulls,0.459,24.4095,0.2302
+1630200,Tre Jones,Chicago Bulls,0.4596,24.3084,0.2302
 1626145,Tyus Jones,Denver Nuggets,0.2206,13.2772,0.2302
 1642357,David Jones Garcia,San Antonio Spurs,0.2459,4.7826,0.2302
 1627884,Derrick Jones Jr.,LA Clippers,0.3105,27.4333,0.2302
 201599,DeAndre Jordan,New Orleans Pelicans,0.2919,15.0769,0.2302
-1631107,Nikola Jović,Miami Heat,0.2612,15.6232,0.2302
+1631107,Nikola Jović,Miami Heat,0.26,15.5493,0.2302
 1641750,Ryan Kalkbrenner,Charlotte Hornets,0.365,20.2056,0.2302
 1641751,Arthur Kaluma,Los Angeles Lakers,0.2302,12.0,0.2302
 1642284,Alex Karaban,Sacramento Kings,0.1801,9.4444,0.2302
 1628379,Luke Kennard,Phoenix Suns,0.321,20.1356,0.2302
-1643257,Jayson Kent,Portland Trail Blazers,0.2136,10.76,0.2302
+1643257,Jayson Kent,Portland Trail Blazers,0.2182,10.4074,0.2302
 1631117,Walker Kessler,Los Angeles Lakers,0.4037,31.5106,0.2302
 1630557,Corey Kispert,Atlanta Hawks,0.3543,16.907,0.2302
 1642261,Dalton Knecht,New York Knicks,0.2527,9.9355,0.2302
@@ -269,7 +269,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 203897,Zach LaVine,Sacramento Kings,0.3752,32.1127,0.2302
 1629111,Jock Landale,Atlanta Hawks,0.3659,20.7791,0.2302
 1642404,Chaz Lanier,Detroit Pistons,0.2295,8.6296,0.2302
-1641796,Pelle Larsson,Miami Heat,0.3258,27.1731,0.2302
+1641796,Pelle Larsson,Miami Heat,0.3229,26.9811,0.2302
 1643588,Tobi Lawal,Dallas Mavericks,0.2369,4.625,0.2302
 1627747,Caris LeVert,Milwaukee Bucks,0.2757,17.3784,0.2302
 1642865,Yaxel Lendeborg,Golden State Warriors,0.3845,32.0,0.2302
@@ -286,7 +286,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1642863,Khaman Maluach,Phoenix Suns,0.3197,13.6136,0.2302
 1630572,Sandro Mamukelashvili,Los Angeles Lakers,0.3813,21.871,0.2302
 1629611,Terance Mann,Brooklyn Nets,0.2334,20.8824,0.2302
-1630544,Tre Mann,Washington Wizards,0.2347,10.3067,0.2302
+1630544,Tre Mann,Washington Wizards,0.2341,10.0909,0.2302
 1643530,Aday Mara,Oklahoma City Thunder,0.3533,22.3529,0.2302
 1628374,Lauri Markkanen,Utah Jazz,0.4687,33.4138,0.2302
 1642881,Bogoljub Marković,Milwaukee Bucks,0.2324,4.3333,0.2302
@@ -298,7 +298,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1631097,Bennedict Mathurin,New Orleans Pelicans,0.3329,24.95,0.2302
 1631255,Karlo Matković,New Orleans Pelicans,0.3093,15.1961,0.2302
 1630178,Tyrese Maxey,Philadelphia 76ers,0.5293,36.9737,0.2302
-1643024,Chris Mañon,Los Angeles Lakers,0.229,4.6923,0.2302
+1643024,Chris Mañon,Los Angeles Lakers,0.2291,4.6923,0.2302
 1630540,Miles McBride,New York Knicks,0.3,22.0,0.2302
 1642272,Jared McCain,Oklahoma City Thunder,0.2856,21.5405,0.2302
 203468,CJ McCollum,Atlanta Hawks,0.4009,28.8365,0.2302
@@ -309,26 +309,26 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1629162,Jordan McLaughlin,San Antonio Spurs,0.2684,8.1184,0.2302
 1642862,Liam McNeeley,Charlotte Hornets,0.2302,10.3137,0.2302
 1629001,De'Anthony Melton,Golden State Warriors,0.3311,23.0879,0.2302
-1630241,Sam Merrill,Cleveland Cavaliers,0.308,25.4268,0.2302
-203114,Khris Middleton,Washington Wizards,0.2645,20.809,0.2302
+1630241,Sam Merrill,Cleveland Cavaliers,0.3138,25.369,0.2302
+203114,Khris Middleton,Washington Wizards,0.2627,20.4176,0.2302
 1642394,Baba Miller,LA Clippers,0.2811,8.3529,0.2302
 1641706,Brandon Miller,Charlotte Hornets,0.3739,30.7426,0.2302
 1641757,Jordan Miller,LA Clippers,0.3438,22.0333,0.2302
-1631159,Leonard Miller,Chicago Bulls,0.3217,15.1,0.2302
+1631159,Leonard Miller,Chicago Bulls,0.3228,14.9306,0.2302
 1631169,Josh Minott,Brooklyn Nets,0.3176,13.4521,0.2302
 1642274,Yves Missi,New Orleans Pelicans,0.3115,20.1932,0.2302
 1642349,Ajay Mitchell,Oklahoma City Thunder,0.3962,27.0825,0.2302
-1630558,Davion Mitchell,Miami Heat,0.35,31.2091,0.2302
+1630558,Davion Mitchell,Miami Heat,0.3535,31.3125,0.2302
 1641759,Dillon Mitchell,Boston Celtics,0.2286,2.0,0.2302
-1628378,Donovan Mitchell,Cleveland Cavaliers,0.546,33.4455,0.2302
+1628378,Donovan Mitchell,Cleveland Cavaliers,0.5443,33.4911,0.2302
 1630596,Evan Mobley,Cleveland Cavaliers,0.4566,32.0112,0.2302
 1642367,Jonathan Mogbo,Sacramento Kings,0.2411,7.84,0.2302
 1628370,Malik Monk,Sacramento Kings,0.3402,20.0306,0.2302
 1630541,Moses Moody,Golden State Warriors,0.3217,25.6833,0.2302
 1631457,Alex Morales,Orlando Magic,0.1994,9.4615,0.2302
-1629630,Ja Morant,Portland Trail Blazers,0.3856,27.8125,0.2302
+1629630,Ja Morant,Portland Trail Blazers,0.3787,27.7059,0.2302
 1630530,Trey Murphy III,New Orleans Pelicans,0.4272,34.7553,0.2302
-1627749,Dejounte Murray,New Orleans Pelicans,0.3368,29.875,0.2302
+1627749,Dejounte Murray,Phoenix Suns,0.3368,29.875,0.2302
 1627750,Jamal Murray,Denver Nuggets,0.5395,35.7965,0.2302
 1631099,Keegan Murray,Sacramento Kings,0.2545,32.6863,0.2302
 1631200,Kris Murray,Memphis Grizzlies,0.2407,20.7895,0.2302
@@ -346,12 +346,12 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1643589,Tyler Nickel,New York Knicks,0.2227,5.0,0.2302
 1642949,Yanic Konan Niederhäuser,LA Clippers,0.2737,10.8039,0.2302
 1630192,Zeke Nnaji,Denver Nuggets,0.2522,10.6935,0.2302
-203994,Jusuf Nurkić,Utah Jazz,0.3767,25.5745,0.2302
+203994,Jusuf Nurkić,Utah Jazz,0.3687,25.4286,0.2302
 1626220,Royce O'Neale,Charlotte Hornets,0.2584,25.5526,0.2302
-1629006,Josh Okogie,Utah Jazz,0.2137,17.6167,0.2302
+1629006,Josh Okogie,Utah Jazz,0.2123,17.6066,0.2302
 1630168,Onyeka Okongwu,Atlanta Hawks,0.3823,31.0345,0.2302
 1643536,Ebuka Okorie,Detroit Pistons,0.2335,4.2,0.2302
-1630171,Isaac Okoro,Chicago Bulls,0.2481,26.1845,0.2302
+1630171,Isaac Okoro,Chicago Bulls,0.2478,26.0286,0.2302
 1643590,Felix Okpara,Washington Wizards,0.2315,2.0,0.2302
 1641807,Norchad Omier,Cleveland Cavaliers,0.2863,9.65,0.2302
 1642391,Ugonna Onyenso,Detroit Pistons,0.2302,12.0,0.2302
@@ -361,31 +361,31 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1642877,Micah Peavy,Oklahoma City Thunder,0.2047,16.0968,0.2302
 1642951,Sean Pedulla,Sacramento Kings,0.2288,4.4286,0.2302
 1642869,Noah Penda,Orlando Magic,0.2603,12.8983,0.2302
-1643408,Darryn Peterson,Utah Jazz,0.334,30.9545,0.2302
+1643408,Darryn Peterson,Utah Jazz,0.3398,31.2174,0.2302
 1641763,Julian Phillips,Houston Rockets,0.2346,8.9375,0.2302
 1642889,Labaron Philon Jr.,Philadelphia 76ers,0.2308,7.6471,0.2302
 1629618,Jalen Pickett,LA Clippers,0.2616,13.871,0.2302
 1643555,Jaron Pierre Jr.,New Orleans Pelicans,0.2167,14.1429,0.2302
 1630590,Scotty Pippen Jr.,Memphis Grizzlies,0.2799,18.7,0.2302
 1631342,Daeqwon Plowden,Sacramento Kings,0.2441,19.0833,0.2302
-203486,Mason Plumlee,Sacramento Kings,0.244,7.9167,0.2302
+203486,Mason Plumlee,Sacramento Kings,0.2441,7.9167,0.2302
 1641764,Brandin Podziemski,Golden State Warriors,0.3751,29.8333,0.2302
 1627751,Jakob Poeltl,Toronto Raptors,0.3673,25.1905,0.2302
 1629673,Jordan Poole,New Orleans Pelicans,0.338,23.2466,0.2302
-1641854,Craig Porter Jr.,Cleveland Cavaliers,0.2904,15.9674,0.2302
+1641854,Craig Porter Jr.,Cleveland Cavaliers,0.2905,15.6915,0.2302
 1629645,Kevin Porter Jr.,Orlando Magic,0.3958,32.175,0.2302
 1629008,Michael Porter Jr.,Brooklyn Nets,0.4399,32.9565,0.2302
-1626171,Bobby Portis Jr.,Miami Heat,0.3574,22.271,0.2302
+1626171,Bobby Portis Jr.,Miami Heat,0.3591,22.1193,0.2302
 204001,Kristaps Porziņģis,Golden State Warriors,0.4002,24.0625,0.2302
 1642366,Quinten Post,Memphis Grizzlies,0.2876,15.5684,0.2302
-1630695,Micah Potter,Portland Trail Blazers,0.3548,15.5634,0.2302
+1630695,Micah Potter,Portland Trail Blazers,0.3519,15.5753,0.2302
 1642962,Drake Powell,Brooklyn Nets,0.2122,19.0548,0.2302
 1626181,Norman Powell,Chicago Bulls,0.4388,29.6071,0.2302
 1627752,Taurean Prince,Detroit Pistons,0.2512,20.4688,0.2302
 1630202,Payton Pritchard,Boston Celtics,0.3779,30.7886,0.2302
-1642878,Tyrese Proctor,Cleveland Cavaliers,0.3046,15.0333,0.2302
+1642878,Tyrese Proctor,Cleveland Cavaliers,0.2967,15.163,0.2302
 1641765,Olivier-Maxence Prosper,Memphis Grizzlies,0.349,16.3176,0.2302
-1642389,Zyon Pullin,Minnesota Timberwolves,0.2692,8.2857,0.2302
+1642389,Zyon Pullin,Minnesota Timberwolves,0.2693,8.2857,0.2302
 1643519,Jayden Quaintance,San Antonio Spurs,0.2302,12.0,0.2302
 1642852,Derik Queen,New Orleans Pelicans,0.3967,23.9528,0.2302
 1629674,Neemias Queta,Boston Celtics,0.405,24.7373,0.2302
@@ -401,7 +401,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1642954,Will Richard,Golden State Warriors,0.2642,19.4862,0.2302
 1630208,Nick Richards,Miami Heat,0.2739,11.7903,0.2302
 1642859,Jase Richardson,Orlando Magic,0.2407,13.2561,0.2302
-1642860,Will Riley,Washington Wizards,0.2948,17.4636,0.2302
+1642860,Will Riley,Washington Wizards,0.2929,17.5268,0.2302
 1642258,Zaccharie Risacher,Dallas Mavericks,0.2945,23.0642,0.2302
 1629130,Duncan Robinson,Detroit Pistons,0.3246,28.0286,0.2302
 1629011,Mitchell Robinson,Boston Celtics,0.367,18.9348,0.2302
@@ -411,16 +411,16 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1627734,Domantas Sabonis,Sacramento Kings,0.4261,31.5763,0.2302
 1642275,Tidjane Salaün,Charlotte Hornets,0.2809,14.411,0.2302
 1642920,Kobe Sanders,LA Clippers,0.249,19.6574,0.2302
-1630611,Gui Santos,Golden State Warriors,0.3308,20.0385,0.2302
+1630611,Gui Santos,Golden State Warriors,0.3309,20.0385,0.2302
 1642879,Ben Saraf,Brooklyn Nets,0.2334,19.625,0.2302
-1642259,Alex Sarr,Washington Wizards,0.3975,26.8409,0.2302
+1642259,Alex Sarr,Washington Wizards,0.3937,26.8889,0.2302
 1631204,Marcus Sasser,Dallas Mavericks,0.2516,12.7812,0.2302
 1643563,Richie Saunders,Memphis Grizzlies,0.2302,12.0,0.2302
 1631248,Baylor Scheierman,Boston Celtics,0.266,18.6116,0.2302
 203471,Dennis Schröder,Charlotte Hornets,0.3008,25.3864,0.2302
 1643637,Jaylin Sellers,Chicago Bulls,0.2649,9.8571,0.2302
 1630578,Alperen Sengun,Houston Rockets,0.5188,33.2946,0.2302
-1641729,Brice Sensabaugh,Utah Jazz,0.3752,21.958,0.2302
+1641729,Brice Sensabaugh,Utah Jazz,0.3753,22.0579,0.2302
 1629012,Collin Sexton,Los Angeles Lakers,0.395,21.4818,0.2302
 1629013,Landry Shamet,New York Knicks,0.2846,25.1895,0.2302
 1630545,Terrence Shannon Jr,Minnesota Timberwolves,0.3357,18.0964,0.2302
@@ -439,7 +439,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 203935,Marcus Smart,Houston Rockets,0.2391,26.2447,0.2302
 1643552,Braden Smith,Indiana Pacers,0.2581,16.0,0.2302
 1630696,Dru Smith,Miami Heat,0.3177,15.0,0.2302
-1630188,Jalen Smith,Chicago Bulls,0.4133,22.6897,0.2302
+1630188,Jalen Smith,Chicago Bulls,0.4147,22.764,0.2302
 1641869,Malachi Smith,Toronto Raptors,0.2733,16.92,0.2302
 1642449,Tolu Smith,Detroit Pistons,0.2817,6.7838,0.2302
 1631095,Jabari Smith Jr.,Houston Rockets,0.3423,34.1074,0.2302
@@ -449,18 +449,18 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1643419,Hannes Steinbach,Charlotte Hornets,0.2639,11.5,0.2302
 1630191,Isaiah Stewart,Memphis Grizzlies,0.348,21.1304,0.2302
 1642892,Bennett Stirtz,Oklahoma City Thunder,0.2916,19.6818,0.2302
-1631124,Julian Strawther,Denver Nuggets,0.294,15.5846,0.2302
-1629622,Max Strus,LA Clippers,0.2599,24.4762,0.2302
+1631124,Julian Strawther,Denver Nuggets,0.2941,15.5846,0.2302
+1629622,Max Strus,LA Clippers,0.26,24.4762,0.2302
 1630591,Jalen Suggs,Orlando Magic,0.3308,27.9259,0.2302
-1643517,Dailyn Swain,Chicago Bulls,0.2255,7.8,0.2302
+1643517,Dailyn Swain,Chicago Bulls,0.2256,7.0,0.2302
 1630256,Jae'Sean Tate,Houston Rockets,0.2343,7.1765,0.2302
 1628369,Jayson Tatum,Boston Celtics,0.4761,34.0357,0.2302
 1642876,Adou Thiero,Los Angeles Lakers,0.2345,6.641,0.2302
-1630560,Cam Thomas,Utah Jazz,0.3109,20.7727,0.2302
-1643509,Meleek Thomas,Cleveland Cavaliers,0.3241,23.1667,0.2302
+1630560,Cam Thomas,Utah Jazz,0.3202,20.6957,0.2302
+1643509,Meleek Thomas,Cleveland Cavaliers,0.3204,22.7895,0.2302
 1641708,Amen Thompson,Houston Rockets,0.4339,35.7851,0.2302
 1641709,Ausar Thompson,Detroit Pistons,0.3783,27.3274,0.2302
-202691,Klay Thompson,Miami Heat,0.3274,22.7477,0.2302
+202691,Klay Thompson,Miami Heat,0.3283,22.8624,0.2302
 1643570,Bruce Thornton,Houston Rockets,0.2395,4.0,0.2302
 1629680,Matisse Thybulle,Los Angeles Lakers,0.2896,20.6892,0.2302
 1631166,Drew Timme,Phoenix Suns,0.2542,8.7407,0.2302
@@ -473,7 +473,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1629018,Gary Trent Jr.,Milwaukee Bucks,0.2198,18.9412,0.2302
 1631131,Oscar Tshiebwe,Houston Rockets,0.3687,12.0588,0.2302
 1626167,Myles Turner,Milwaukee Bucks,0.3084,26.6422,0.2302
-1642281,Jaylon Tyson,Cleveland Cavaliers,0.3201,26.1667,0.2302
+1642281,Jaylon Tyson,Cleveland Cavaliers,0.3147,26.2065,0.2302
 1643640,Ernest Udeh Jr.,Cleveland Cavaliers,0.2302,12.0,0.2302
 1627832,Fred VanVleet,Houston Rockets,0.3354,30.0556,0.2302
 1629020,Jarred Vanderbilt,Los Angeles Lakers,0.2569,15.1717,0.2302
@@ -495,14 +495,14 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1629023,P.J. Washington,Dallas Mavericks,0.3212,30.7234,0.2302
 1630570,Trendon Watford,New Orleans Pelicans,0.2995,17.0137,0.2302
 1642364,Jamir Watkins,Washington Wizards,0.274,20.58,0.2302
-1631212,Peyton Watson,Cleveland Cavaliers,0.3184,28.8182,0.2302
+1631212,Peyton Watson,Cleveland Cavaliers,0.3224,28.8,0.2302
 1642377,Jaylen Wells,Memphis Grizzlies,0.308,26.3043,0.2302
 1641705,Victor Wembanyama,San Antonio Spurs,0.731,29.8962,0.2302
 1629632,Coby White,Charlotte Hornets,0.41,24.5132,0.2302
 1628401,Derrick White,Boston Celtics,0.3657,32.5294,0.2302
 1641715,Cam Whitmore,Denver Nuggets,0.2949,14.8889,0.2302
 1630598,Aaron Wiggins,Atlanta Hawks,0.3174,23.1682,0.2302
-203952,Andrew Wiggins,Miami Heat,0.3382,28.6111,0.2302
+203952,Andrew Wiggins,Miami Heat,0.3376,28.4182,0.2302
 1642873,Amari Williams,Boston Celtics,0.2292,6.5455,0.2302
 1630314,Brandon Williams,Golden State Warriors,0.4073,20.2553,0.2302
 1642262,Cody Williams,Minnesota Timberwolves,0.2434,19.2418,0.2302
@@ -511,7 +511,7 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1631119,Jaylin Williams,Oklahoma City Thunder,0.2822,19.1205,0.2302
 1629026,Kenrich Williams,Oklahoma City Thunder,0.3224,18.06,0.2302
 1631109,Mark Williams,Phoenix Suns,0.4276,23.5833,0.2302
-1630172,Patrick Williams,Chicago Bulls,0.2402,20.4082,0.2302
+1630172,Patrick Williams,Chicago Bulls,0.2388,20.28,0.2302
 1630533,Ziaire Williams,Los Angeles Lakers,0.3076,22.7021,0.2302
 1629057,Robert Williams III,Portland Trail Blazers,0.4359,16.9011,0.2302
 1629627,Zion Williamson,New Orleans Pelicans,0.5242,31.0392,0.2302
@@ -520,8 +520,8 @@ PLAYER_ID,PLAYER_NAME,TEAM_NAME,rate,exp_min,repl
 1630164,James Wiseman,New York Knicks,0.2566,10.6786,0.2302
 1642874,Danny Wolf,Brooklyn Nets,0.2876,21.7528,0.2302
 1642905,Yang Hansen,Portland Trail Blazers,0.208,7.4923,0.2302
-1629027,Trae Young,Washington Wizards,0.4154,31.9298,0.2302
-1642959,Chris Youngblood,Portland Trail Blazers,0.2431,7.587,0.2302
+1629027,Trae Young,Washington Wizards,0.4159,31.8644,0.2302
+1642959,Chris Youngblood,Portland Trail Blazers,0.2353,7.6042,0.2302
 1642911,Rocco Zikarsky,Minnesota Timberwolves,0.2415,5.8571,0.2302
 1627826,Ivica Zubac,Indiana Pacers,0.3899,28.0488,0.2302
 1641783,Tristan da Silva,Orlando Magic,0.3162,26.2655,0.2302
