@@ -58,7 +58,7 @@ BASE_URL = "https://api.balldontlie.io/v1"
 
 ELO_START = 1500
 ELO_K = 20
-ELO_SEASON_REGRESSION = 0.25
+ELO_SEASON_REGRESSION = 0.75  # 13.12.2026: 0.25 -> 0.75 (nur 25 % Vorjahres-Elo); Test 2025 Brier 0,1986 -> 0,1971, 2026 0,2322 -> 0,2293
 FORM_WINDOW = 10
 
 _BASIS = os.path.dirname(os.path.abspath(__file__))
